@@ -1,0 +1,37 @@
+# logs and script output
+data/
+cowrie.json*
+*.log
+*.csv
+out.txt
+
+# captured files from the honeypot
+downloads/
+tty/
+
+# lab accounts, wordlists and live config
+userdb.txt
+users.txt
+pass.txt
+cowrie.cfg
+
+# secrets and keys
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editor, system and backup files
+.vscode/
+Thumbs.db
+desktop.ini
+*.bak
+*.bkp
+*.zip
